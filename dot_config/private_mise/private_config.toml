@@ -1,7 +1,7 @@
 [tools]
 node = "lts"
 atuin = "latest"
-claude = "latest"
+claude-code = "latest"
 codex = "latest"
 python = "3.13"
 
