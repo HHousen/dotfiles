@@ -9,5 +9,8 @@
   "theme": "dark",
   "permissions": {
     "defaultMode": "auto"
-  }
+  },
+  "idleCompaction": false,
+  "cleanupPeriodDays": 21,
+  "desktopSessionCleanupPeriodDays": 21
 }
